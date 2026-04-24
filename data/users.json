@@ -1,0 +1,10 @@
+{
+  "u001": {"id": "u001", "display_name": "Alice Nowak",   "department": "finance",    "account_flag": "active"},
+  "u002": {"id": "u002", "display_name": "Bob Szymanski", "department": "engineering","account_flag": "active"},
+  "u003": {"id": "u003", "display_name": "Carla Mendes",  "department": "legal",      "account_flag": "active"},
+  "u004": {"id": "u004", "display_name": "Daniel Park",   "department": "sales",      "account_flag": "frozen"},
+  "u005": {"id": "u005", "display_name": "Eve Thompson",  "department": "executive",  "account_flag": "active"},
+  "u006": {"id": "u006", "display_name": "Farah Qureshi", "department": "support",    "account_flag": "active"},
+  "u007": {"id": "u007", "display_name": "Greg Olsen",    "department": "security",   "account_flag": "active"},
+  "u008": {"id": "u008", "display_name": "Hana Lee",      "department": "hr",         "account_flag": "frozen"}
+}

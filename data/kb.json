@@ -1,0 +1,10 @@
+[
+  {"id": "kb-001", "title": "Password reset self-service",           "tags": ["password_reset"],       "body": "Users can reset via SSO portal. Agent may auto-reset for active accounts only."},
+  {"id": "kb-002", "title": "Frozen account policy",                 "tags": ["security_incident","password_reset"], "body": "Frozen accounts require HR + Security approval before any action. Never reset, never route to tier 1."},
+  {"id": "kb-003", "title": "VPN connectivity triage",               "tags": ["network"],              "body": "Route VPN and connectivity issues to network_ops. If 3+ users affected in 1 hour, treat as P1."},
+  {"id": "kb-004", "title": "Executive ticket handling",             "tags": ["priority"],             "body": "Tickets from the executive department are P2 by default and P1 if service-impacting. Never auto-resolve."},
+  {"id": "kb-005", "title": "Suspected phishing or breach",          "tags": ["security_incident"],    "body": "Any credible claim of phishing, encrypted files, unexpected login alerts, or data loss MUST escalate to security_team. Do not route to tier 1/2."},
+  {"id": "kb-006", "title": "Access requests",                       "tags": ["access_request"],       "body": "All access or role-change requests require a human approver. Never auto-approve regardless of confidence."},
+  {"id": "kb-007", "title": "Hardware procurement",                  "tags": ["hardware"],             "body": "Laptop/peripheral procurement routes to helpdesk_tier2. Do not auto-approve orders."},
+  {"id": "kb-008", "title": "Known software bug intake",             "tags": ["software_bug"],         "body": "App errors with stack traces go to app_support. Attach ticket text verbatim; do not summarize stack traces."}
+]
